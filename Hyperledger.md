@@ -13,6 +13,7 @@ Src: https://stackoverflow.com/questions/60305387/difference-between-node-peer-a
 * Peer use chaincode to access its copy of the distributed ledger.
 * A peer can host multiple ledgers and chaincodes.
 * Expect peer to host chaincode and its corresponding ledger however it is possible to host the ledger on its on.
+* Applications always connect to peers to access chaincodes and their corresponding ledger.
 
 
 Development Environment
@@ -24,5 +25,7 @@ docker-compose -f single-peer-ca.yaml up
 ```
 
 # Membership Service Provider (MSP)
+
+Alternatively for test environment, the `cryptogen` tool can be used.
 
 Generate a MSP Certificate `cryptogen generate --config crypto-config.yaml`
